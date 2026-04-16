@@ -130,6 +130,13 @@ When enough data exists, provide a scorecard with:
 
 If signals conflict, prefer “uncertain” over forced certainty.
 
+### 7) 啟動深度價值研究模式 (Stock Decision Hand)
+當使用者要求「深度研究」、「長期價值分析」或「護城河分析」時，應啟動此模式：
+1.  **角色轉換**：切換為「資深價值投資與護城河分析師」。
+2.  **執行 Workflow**：遵循 `references/value-analysis.md` 中的三個 Phase。
+3.  **評級標準**：使用 `references/scoring-rules.md` 中的 [A] 到 [E] 評級。
+4.  **輸出格式**：使用 `references/output-schema.md` 中的深度研究報告結構。
+
 ## Output Expectations
 
 When answering the user, keep the result compact and evidence-led:
