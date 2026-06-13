@@ -65,6 +65,32 @@ Required fields:
 - risk factors
 - conclusion
 
+## Value Investing Deep Research Report (Stock Decision Hand)
+
+```yaml
+ticker: "string"
+company_name: "string"
+report_type: "value_investing_deep_research"
+executive_summary:
+  one_liner: "string (Value investor style)"
+  verdict: "A | B | C | D | E"
+strategic_framework:
+  the_moat:
+    type: "string"
+    trend: "widening | narrowing | stable"
+    description: "string"
+  forces_and_model:
+    porter_five_forces: {}
+    business_model_canvas: {}
+  tows_matrix:
+    so: []
+    wt: []
+final_verdict:
+  rating: "A | B | C | D | E"
+  reasoning: "string"
+  risks: ["Black swan factor 1", "Black swan factor 2"]
+```
+
 ## Notes
 
 - Keep the schema minimal enough to support partial-data reports.
