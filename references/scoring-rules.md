@@ -108,6 +108,25 @@ Use as a modifier only.
 - Do not let it override official data.
 - Use it to warn about overheat, overcrowding, or crowd reversal risk.
 
+### Structural isolation (a stronger rule than "please don't override")
+"Do not let sentiment override official data" is easy to say and easy to break by
+accident — a stray numeric nudge, a weight bump, and the crowd has quietly moved a
+decision. A more robust posture is to make it *structurally impossible*:
+
+- Let the sentiment / contrarian layer emit only a **categorical** stance
+  (e.g. crowded / balanced / fearful / euphoric), **never a numeric score** that
+  could be summed into a decision total. If it cannot produce a number, it cannot
+  silently tilt a computed verdict.
+- Read sentiment **only** as a bucketed, non-authoritative signal; feed it into the
+  narrative and the risk warning, **not** into the trend/fundamental/valuation math.
+- Surface the **divergence** between the crowd and the official read as its own
+  labelled line (e.g. low / medium / high divergence) instead of blending it in —
+  a high divergence is information for the reader, not an input to the score.
+
+The point: "sentiment is auxiliary" is enforced most reliably by *what the layer is
+allowed to output*, not by remembering to be careful. Keep it categorical and it
+stays a warning layer by construction.
+
 ## Maintenance Notes
 
 - Keep labels consistent with `references/output-schema.md`.
