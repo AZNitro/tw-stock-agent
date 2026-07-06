@@ -12,6 +12,22 @@ Signals:
 - broad participation
 - healthy volume confirmation
 
+### Momentum Slope Score
+A medium-term companion to the short-window Trend Score. Where Trend reacts to the
+last few sessions, Momentum Slope reads the whole recent close series so a name that
+is down over 5 days but up over 20+ days is not mislabeled (and vice versa).
+
+Signals:
+- sign and steepness of the ordinary-least-squares slope over the recent close series
+  (e.g. the last ~20-24 daily closes), normalised by the mean price to a per-day drift
+- agreement (or divergence) between the medium-term slope and the short-window trend
+- neutral (no contribution) when the series is too short to be meaningful
+
+Guidance:
+- treat it as a complement to Trend, not a replacement — a modest weight is enough
+- a positive slope with a weak short-window trend is a "still trending up, just paused"
+  read; a negative slope with a strong short-window pop warns of a fading bounce
+
 ### Fundamental Score
 Signals:
 - revenue growth
@@ -44,6 +60,8 @@ Signals:
 ## Decision Guidance
 
 - If trend is strong but sentiment is crowded, raise caution.
+- If the short-window trend and the medium-term momentum slope disagree, prefer the
+  slower medium-term read and note the divergence.
 - If fundamentals improve but price weakens, note divergence.
 - If all sources align, confidence can be higher.
 - If sources conflict, prefer an uncertainty label.
