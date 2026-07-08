@@ -121,6 +121,9 @@ If a separate Banini / reverse-indicator skill exists in the workspace, use it a
 ### 7) Synthesize into a scorecard
 When enough data exists, provide a scorecard with:
 - **Trend**: bullish / neutral / bearish
+- **Momentum (medium-term)**: rising / flat / falling — the sign of the momentum
+  slope over the recent close series (see `references/scoring-rules.md`); note when it
+  disagrees with the short-window Trend
 - **Fundamentals**: improving / stable / weakening
 - **Valuation**: cheap / fair / rich / unclear
 - **Catalysts**: positive / neutral / negative
@@ -129,6 +132,18 @@ When enough data exists, provide a scorecard with:
 - **Confidence**: low / medium / high
 
 If signals conflict, prefer “uncertain” over forced certainty.
+
+#### A "no-action" verdict is a first-class result
+Not every name warrants a move. When the expected edge does not clearly beat the
+friction of acting (transaction cost, tax, slippage, or a change too small to matter),
+say **no-action** explicitly instead of forcing a bullish/bearish label:
+- lead with *why nothing changes* (e.g. "the edge is real but doesn't beat the round-trip
+  cost", or "the change is within noise")
+- when possible, say **how close it was** — "a modest positive read, but it would need a
+  clearly stronger signal to justify acting" — so the reader knows whether it is *almost*
+  actionable or *far* from it
+- a disciplined "hold / no-action" repeated across sessions is a signal of consistency,
+  not indecision. Do not manufacture a call just to appear decisive.
 
 ### 7) 啟動深度價值研究模式 (Stock Decision Hand)
 當使用者要求「深度研究」、「長期價值分析」或「護城河分析」時，應啟動此模式：
@@ -180,6 +195,13 @@ Provide a table with:
 - sentiment score
 - risk rating
 - final note
+
+Then add a **worth-acting ranking** below the table: sort the names by how actionable
+they are right now (the strength of the net edge — the case *for* acting minus the
+friction of acting), most actionable first. Push no-action / within-noise / low-quality
+names to the bottom and label them as such. This turns a flat comparison into a single
+"if you only look at one, look at this" read, and makes it obvious which names are just
+being monitored rather than recommended.
 
 ### For market / sector analysis
 Provide:
