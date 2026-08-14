@@ -1,3 +1,5 @@
+
+
 # Taiwan Stock Analysis Agent
 
 A structured AI agent for analyzing Taiwan equities using official exchange data, market narrative sources, web/news search, and optional contrarian sentiment signals.
@@ -81,6 +83,14 @@ Used to detect:
 - reverse-risk situations
 
 This is a **supporting signal only**, not the core decision layer.
+
+### 6. Stock Decision Hand
+Integrates a senior value investing and moat analysis framework.
+Used to analyze:
+- long-term intrinsic value
+- moat depth and trend changes
+- business model antifragility
+- A-E long-term investment ratings
 
 ## Agent Architecture
 
